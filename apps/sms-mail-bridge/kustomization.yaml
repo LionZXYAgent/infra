@@ -5,6 +5,7 @@ resources:
 - deployment.yaml
 - service.yaml
 - ingressroute.yaml
+- middleware.yaml
 - networkpolicy.yaml
 configMapGenerator:
 - name: sms-mail-bridge-code
