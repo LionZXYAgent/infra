@@ -7,7 +7,7 @@ spec:
   interval: 1h
   url: https://github.com/LionZXYOrg/acorn-care-bot
   ref:
-    commit: 58b916bd4ec294cc65ec6a7ed307ca8ad779ab46
+    commit: 37837a5a557787e6290626f93a06712fce768e9a
   ignore: |
     /*
     !/deploy
