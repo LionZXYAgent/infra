@@ -30,4 +30,4 @@ spec:
         name: telegram-bot-suite
       spec:
         values:
-          image: ghcr.io/lionzxyorg/acorn-care-bot:sha-041a339dd535bb184ade31dd3852da57cae95d05@sha256:9c0940ed725d3cf0376a944e1c5aad5e6fd268db82c81f179780e1e3e3e3d6ef
+          image: ghcr.io/lionzxyorg/acorn-care-bot:sha-58b916bd4ec294cc65ec6a7ed307ca8ad779ab46@sha256:8a11fcbe9ad31042e6a1b360d532e692c6dee498c31413fe6508cf1472e01916
